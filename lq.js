@@ -8,5 +8,5 @@
 	    $(this).removeClass('xepo_ads');
 
 	    //ubah google dengan ads direct link
-	    window.open('https://hailofficemeasure.com/rupsfwt7q?key=2575bdae8f48b89e0a9447fe43c7e748', '_blank');
+	    window.open('https://arwf.org/4/rupsfwt7q?key=2575bdae8f48b89e0a9447fe43c7e748', '_blank');
 	});
